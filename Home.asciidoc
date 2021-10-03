@@ -1,0 +1,8 @@
+# Waterfall
+### Dikenal sebagai metode tradisional yang dianggap sudah kuno dan tidak fleksibel, Pertama kali dibuat pada tahun 1970. Metode ini membutuhkan banyak dokumentasi pada awal pembuatannya. 
+
+# Agile
+### Metode ini dibuat untuk mengamodasi perubahan serta menghasilkan perangkat lunak lebih cepat. Agile ditujukan untuk menangani munculnya berbagai variabel yang mungkin terjadi dalam pengembangan sebuah proyek.
+
+# Scrum
+### Metode ini pada dasarnya meminjam filosofi metode Agile dalam hal pengembangan dan penggunaannya. Cara kerja metode ini dengan memecah tujuan kecil pada awal proyek dan mengerjakan terlebih dahulu tujuan - tujuan kecil
